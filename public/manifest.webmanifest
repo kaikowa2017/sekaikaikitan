@@ -1,0 +1,19 @@
+{
+  "name": "世界怪異監視機構",
+  "short_name": "怪異監視",
+  "description": "未確認現象・都市伝説・怪異報告を調査する読み物型ホラーゲーム。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08080d",
+  "theme_color": "#08080d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
